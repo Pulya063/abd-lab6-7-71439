@@ -11,4 +11,4 @@ SELECT k.email,
        (SELECT COUNT(*) FROM zamowienia z WHERE z.klient_id = k.id) AS ile_zamowien
 FROM klienci k
 WHERE k.miasto = 'Rzeszów';
-    
+ 
