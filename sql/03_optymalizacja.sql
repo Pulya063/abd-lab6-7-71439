@@ -1,7 +1,7 @@
 -- 1. Indeksy (należy uzupełnić)
-CREATE INDEX IF NOT EXISTS idx_zamowienia_data_kwota ON zamowienia(data_zam, kwota)
-CREATE INDEX IF NOT EXISTS idx_zamowienia_klient_id ON zamowienia(klient_id)
-CREATE INDEX IF NOT EXISTS idx_klienci_miasto ON klienci(miasto)
+CREATE INDEX IF NOT EXISTS idx_zamowienia_data_kwota ON zamowienia(data_zam, kwota);
+CREATE INDEX IF NOT EXISTS idx_zamowienia_klient_id  ON zamowienia(klient_id);
+CREATE INDEX IF NOT EXISTS idx_klienci_miasto        ON klienci(miasto);
 
 -- 2.   Aktualizacja statystyk tabel
 ANALYZE klienci;
